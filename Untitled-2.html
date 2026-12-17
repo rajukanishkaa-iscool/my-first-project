@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HOLAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ANTOOOOOOOOOOOOOOOOOOOOOOOO</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ffe0ec, #e6d5ff);
+            text-align: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+            color: #8e3670;
+        }
+
+        h1 {
+            margin-top: 50px;
+            font-size: 40px;
+        }
+
+        p {
+            font-size: 18px;
+        }
+
+        .envelope {
+            background: #ff8fab;
+            width: 200px;
+            height: 130px;
+            margin: 50px auto;
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            font-size: 55px;
+            transition: 0.4s;
+        }
+
+        .envelope:hover {
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        .letter {
+            display: none;
+            background: white;
+            padding: 25px;
+            width: 70%;
+            max-width: 400px;
+            margin: 20px auto;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px #d99ab5;
+            animation: appear 1s;
+            line-height: 1.7;
+        }
+
+        button {
+            background: #ff5c8a;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+            margin: 15px;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #d6336c;
+            transform: scale(1.08);
+        }
+
+        #surprise {
+            display: none;
+            font-size: 22px;
+            margin: 25px;
+            animation: appear 1s;
+        }
+
+        #final {
+            display: none;
+            margin: 30px;
+            animation: appear 1s;
+        }
+
+        .box {
+            background: rgba(255,255,255,0.7);
+            padding: 15px;
+            margin: 15px auto;
+            width: 75%;
+            max-width: 450px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px #d99ab5;
+        }
+
+        .heart {
+            position: fixed;
+            bottom: -20px;
+            animation: float 5s linear infinite;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        @keyframes float {
+            from {
+                transform: translateY(0);
+                opacity: 1;
+            }
+            to {
+                transform: translateY(-100vh);
+                opacity: 0;
+            }
+        }
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1> ANTONYYYYYYYYYYYYYYYYY 💗</h1>
+
+    <p>THANKYOUSMMMMMMM FOR EXISTINGGGGGGGGGGG✨</p>
+
+    <p>WELCOME TO THE SOTTA APPRECIATION DEPARTMENT 🫡</p>
+
+    <div class="envelope" onclick="openLetter()">
+        💌
+    </div>
+
+    <p>CLICK THIS THALAA UNAKUU LETTER IRUKEEYY 👆</p>
+
+    <div class="letter" id="letter">
+
+        <h2>HEYY SOTTA 🤩</h2>
+
+        <p>
+            U HAVE NO IDEA HOW MUCH U HAVE HEALED ME AND IM SO GRATEFUL TO HAVE U BY MY SIDE ANDD EPOMEE SIRICHITEEE IRUU UN SIRIPUU ALAGAA IRUKUMMMMMMMMMMMMM ANDDDDDDDD U R THE BEST BLUEBERRY FLAVOURED BUBBLEGUM ✨
+        </p>
+
+        <p>
+            ALSO PLS NEVER STOP BEING THIS CRACKHEAD.
+            UNNA MAARI ORU PIECE KIDAIKARATHU KASTAM THALA 😭
+        </p>
+
+        <p>
+            
+        </p>
+
+        <button onclick="showMessage()">
+            OPEN PANU DA MOTTA
+        </button>
+
+    </div>
+
+    <div id="surprise">
+
+        <h2>ITHA KELUUUU 💖</h2>
+
+        <div class="box">
+            <h3>1. OFFICIAL CERTIFICATE 🏆</h3>
+            <p>NE ORU MAJJAVANA PAYAN DA.</p>
+            <p>Certified by: KANI UNIVERSITY.</p>
+        </div>
+
+        <div class="box">
+            <h3>2. IMPORTANT ANNOUNCEMENT 📢</h3>
+            <p>YOU DESERVE THE VERY BEST DA KANNA.</p>
+            <p>AND YES, THIS IS A NON-NEGOTIABLE STATEMENT.</p>
+        </div>
+
+        <div class="box">
+            <h3>3. NATIONAL EMERGENCY 🚨</h3>
+            <p>EPO MOMOS SAPDA POROM?</p>
+            <p>KANI THE GREAT NEEDS AN ANSWER.</p>
+        </div>
+
+        <div class="box">
+            <h3>4. WARNING ⚠️</h3>
+            <p>TOO MUCH SOTTA-NESS DETECTED.</p>
+            <p>PLEASE REMAIN THE SAME.</p>
+        </div>
+
+        <div class="box">
+            <h3>5. RANDOM FACT 🧠</h3>
+            <p>BLUEBERRY BUBBLEGUM HAS OFFICIALLY BECOME YOUR TITLE.</p>
+            <p>Certified by : KANI THE MASS </p>
+            <p>NO APPEALS ALLOWED.</p>
+        </div>
+
+        <button onclick="finalSurprise()">
+            LAST LAST PLS PARU 😝
+        </button>
+
+    </div>
+
+    <div id="final">
+
+        <h1>MUDURIYA 😭</h1>
+
+        <h2>UNTA ONU SOLANUM! ✨</h2>
+
+        <p>VAZHKAI ORU VATTAM DA.</p>
+
+        <p>NE JETTY PODU DA.</p>
+
+        <p>ALSO DON'T FORGET TO BUY ME MOMOS.</p>
+
+        <h1>🫵🏻💗</h1>
+
+        <h2>THANK YOU FOR BEING HERE!</h2>
+
+        <p>NEE NALLA IRU DA MOTTA.</p>
+
+        <p>— KANIIIIIIIIIIIIIII 💌</p>
+
+        <p>END OF TRANSMISSION. OVER AND OUT. 🫡</p>
+
+    </div>
+
+    <script>
+
+        function openLetter() {
+            document.getElementById("letter").style.display = "block";
+
+            document.getElementById("letter").scrollIntoView({
+                behavior: "smooth"
+            });
+        }
+
+        function showMessage() {
+            document.getElementById("surprise").style.display = "block";
+
+            document.getElementById("surprise").scrollIntoView({
+                behavior: "smooth"
+            });
+        }
+
+        function finalSurprise() {
+            document.getElementById("final").style.display = "block";
+
+            document.getElementById("final").scrollIntoView({
+                behavior: "smooth"
+            });
+        }
+
+        function createHeart() {
+
+            let heart = document.createElement("div");
+
+            heart.className = "heart";
+
+            let emojis = ["💗", "💕", "✨", "🌸", "🫶🏻", "🦋"];
+
+            heart.innerHTML = emojis[
+                Math.floor(Math.random() * emojis.length)
+            ];
+
+            heart.style.left = Math.random() * 100 + "vw";
+
+            heart.style.fontSize = Math.random() * 20 + 15 + "px";
+
+            document.body.appendChild(heart);
+
+            setTimeout(function() {
+                heart.remove();
+            }, 5000);
+
+        }
+
+        setInterval(createHeart, 400);
+
+    </script>
+
+</body>
+</html>
